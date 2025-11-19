@@ -1,0 +1,12 @@
+[submodule "nexus-dark-pool-node"]
+	path = nexus-dark-pool-node
+	url = https://github.com/lajosdeme/nexus-dark-pool-node
+[submodule "nexus-contracts"]
+	path = nexus-contracts
+	url = https://github.com/lajosdeme/nexus-contracts
+[submodule "nexus-oracle"]
+	path = nexus-oracle
+	url = https://github.com/lajosdeme/nexus-oracle
+[submodule "NexusFinance"]
+	path = NexusFinance
+	url = https://github.com/aloksahay/NexusFinance
